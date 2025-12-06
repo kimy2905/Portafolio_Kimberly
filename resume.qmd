@@ -1,89 +1,154 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Kimberly Juarez's CV
+editor: 
+  markdown: 
+    wrap: 72
 ---
+
 # Isaac Newton
-Physicist, Mathematician, Cambridge professor.
 
-<div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-</div>
+Data Science Student
 
+::: {#webaddress}
+<a href="jua22004@byui.edu">jua22004\@byui.edu</a> \|
+<a href="https://kimy2905.github.io/Portafolio-Kimberly-Juarez/">My
+personal page</a>
+:::
 
 ## Currently
 
-Standing on the shoulders of giants
+Second-year Data Science majo student passionate about transforming data
+into meaningful insights and using technology to improve people’s lives.
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+-   Data analysis & visualization (Python, R, SQL, Pandas, ggplot2)
 
+-   Machine learning fundamentals & model fine-tuning (HuggingFace,
+    PyTorch)
+
+-   Web development (JavaScript, HTML/CSS, React/Next.js)
+
+-   UX design principles & human-centered research
+
+-   Leadership, project management, and collaborative problem-solving
 
 ### Research interests
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+-   Applied AI in healthcare and accessibility
 
+-   Data science for social impact
+
+-   Cybersecurity fundamentals
+
+-   Human-computer interaction & user-centered design
+
+-   Building tools that support women and underrepresented groups in
+    STEM
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+**2022 – Present**
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+-   Brigham Young University–Idaho
 
-- Sizar
+-   B.S. in Data Science
 
-`1667 - death`
-__Trinity College, Cambridge__
+**Coursework:** Machine Learning, Data Wrangling, Statistics, Software
+Engineering, Networking, UX Design
 
-- Fellow
+## Leadership & Experience
 
+**2023 – Present Society of Women Engineers (SWE)**
 
+-   Led initiatives supporting women and disadvantaged groups in STEM
 
-## Awards
+-   Introduced a health-tracking research project and improved interview
+    practices using unbiased question design
 
-`2012`
-President, *Royal Society*, London, UK
+**2023 – 2024 Hackathon President**
 
-Associate, *French Academy of Science*, Paris, France
+-   Directed an event with over 200 participants, the largest in program
+    history
 
+-   Managed cross-department coordination, solved logistical challenges,
+    and delivered a seamless awards ceremony
 
+-   Strengthened team communication, leadership, and rapid
+    problem-solving under pressure
 
-## Publications
+**2023 – Present Tutor — Web Development**
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+-   Teach HTML, CSS, JavaScript, API usage, and debugging skills
 
-### Journals
+-   Help students build dynamic applications and gain confidence in tech
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+-   Known for an encouraging, upbeat teaching style
 
-`1669`
-Lectiones opticæ.
+**2022 – 2023 Palomino Diamonds — Social Media Manager**
 
-etc. etc. etc.
+-   Created digital content, managed brand presence, and improved
+    engagement
 
-### Patents
+## Awards / Recognition
 
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+BYUI Full Grant
 
+### Projects
+
+**ASL Sign Language Translator**
+
+Developing a real-time ASL interpretation tool using computer vision &
+machine learning
+
+Outputs text predictions with potential for future multilingual sign
+support
+
+**MoodRing (Next.js & CSS Modules)**
+
+Built a mood-tracking web app using client-side state and custom UI
+design
+
+**Music Playlist Manager**
+
+Created CRUD operations with Firebase cloud storage and relational
+tables
+
+**Air Quality Index Mapping**
+
+Implemented interactive AQI visualizations with API calls and JavaScript
+
+**Financial Modeling Dashboards (Excel / R)**
+
+Designed dynamic dashboards for corporate financial simulations
+
+Automated data pipelines, summary tables, and year-to-date analytics
 
 ## Occupation
 
-`1600`
-__Royal Mint__, London
+**Present**
 
-- Warden
-- Minted coins
+**Research & Assessment Assistant, Brigham Young University–Idaho**
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+-   Conduct qualitative and quantitative research to analyze student
+    experiences and identify areas for improvement.
 
+-   Facilitate focus groups and gather narrative insights to understand
+    student needs, perceptions, and challenges.
 
+-   Clean, analyze, and interpret data to support institutional
+    decision-making.
 
+-   Collaborate with campus teams to design assessments, report
+    findings, and recommend actionable strategies that enhance student
+    success.
+
+-   Develop data-driven insights that help improve academic programs,
+    student services, and community engagement.
+
+```{=html}
 <!-- ### Footer
 
-Last updated: May 2013 -->
+Last updated: December 6 -->
+```
